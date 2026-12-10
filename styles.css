@@ -1113,10 +1113,11 @@ p {
 .project-gallery img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 9;
   border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 13px 13px 13px 5px;
   object-fit: cover;
+  object-position: center;
   box-shadow: 0 5px 14px rgba(102, 61, 93, 0.1);
 }
 
