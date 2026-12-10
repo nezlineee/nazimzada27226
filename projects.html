@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6cbdc">
+    <meta name="description" content="Project placeholders for Nazrin Azimzada's portfolio.">
+    <title>Nazrin Azimzada — Projects</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="scene" aria-hidden="true">
+      <div class="sky-glow"></div><div class="moon"></div>
+      <div class="constellation constellation--one"></div><div class="constellation constellation--two"></div>
+      <div class="cloud cloud--one"></div><div class="cloud cloud--two"></div>
+      <div class="cloud cloud--three"></div><div class="cloud cloud--four"></div>
+      <svg class="landscape" viewBox="0 0 1600 650" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <linearGradient id="distantHills" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d89aaf"/><stop offset="1" stop-color="#b97592"/></linearGradient>
+          <linearGradient id="villageStone" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#b97791"/><stop offset="1" stop-color="#82526f"/></linearGradient>
+          <linearGradient id="nearHills" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9d6484"/><stop offset="1" stop-color="#684563"/></linearGradient>
+          <linearGradient id="roof" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#81516f"/><stop offset="1" stop-color="#543852"/></linearGradient>
+          <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <path class="hill hill--far" d="M0 370 Q190 275 365 345 T720 330 T1080 352 T1600 286 V650 H0Z"/>
+        <path class="hill hill--mid" d="M0 430 Q210 355 405 415 T795 390 T1195 420 T1600 350 V650 H0Z"/>
+        <g class="village">
+          <path class="wall" d="M490 512 V405 H530 V385 H570 V405 H605 V377 H648 V402 H688 V384 H730 V405 H770 V382 H812 V405 H852 V385 H894 V406 H934 V382 H976 V405 H1016 V386 H1058 V408 H1098 V512Z"/>
+          <path class="wall-top" d="M490 405 H530 V385 H570 V405 H605 V377 H648 V402 H688 V384 H730 V405 H770 V382 H812 V405 H852 V385 H894 V406 H934 V382 H976 V405 H1016 V386 H1058 V408 H1098"/>
+          <g class="tower"><path d="M552 401 V277 H594 V401Z"/><path class="roof-shape" d="M542 281 L573 222 L604 281Z"/><path class="roof-cap" d="M568 228 L573 211 L578 228Z"/><path class="window" d="M567 329 Q573 317 579 329 V355 H567Z"/></g>
+          <g class="tower"><path d="M714 401 V307 H756 V401Z"/><path class="roof-shape" d="M704 311 L735 252 L766 311Z"/><path class="roof-cap" d="M730 258 L735 241 L740 258Z"/><path class="window" d="M729 344 Q735 332 741 344 V366 H729Z"/></g>
+          <g class="tower tower--high"><path d="M829 402 V222 H879 V402Z"/><path class="roof-shape" d="M817 229 L854 150 L891 229Z"/><path class="roof-cap" d="M849 157 L854 136 L859 157Z"/><path class="window" d="M846 291 Q854 276 862 291 V322 H846Z"/></g>
+          <g class="tower"><path d="M964 401 V298 H1006 V401Z"/><path class="roof-shape" d="M954 302 L985 243 L1016 302Z"/><path class="roof-cap" d="M980 249 L985 232 L990 249Z"/><path class="window" d="M979 340 Q985 328 991 340 V363 H979Z"/></g>
+          <path class="gate" d="M777 512 V456 Q777 421 812 421 Q847 421 847 456 V512Z"/><path class="gate-light" d="M791 512 V458 Q791 435 812 435 Q833 435 833 458 V512Z"/>
+          <path class="flag" d="M854 148 V105 L883 115 L854 126Z"/>
+          <g class="house house--left"><path d="M613 481 V425 H675 V481Z"/><path class="house-roof" d="M604 428 L644 390 L684 428Z"/><path class="house-door" d="M638 481 V449 Q644 438 650 449 V481Z"/></g>
+          <g class="house house--right"><path d="M895 484 V428 H947 V484Z"/><path class="house-roof" d="M887 431 L921 396 L955 431Z"/><path class="house-door" d="M915 484 V454 Q921 443 927 454 V484Z"/></g>
+        </g>
+        <path class="hill hill--front" d="M0 532 Q190 478 390 535 T785 515 T1180 544 T1600 490 V650 H0Z"/>
+        <path class="hill hill--foreground" d="M0 593 Q260 536 480 580 T900 569 T1300 578 T1600 546 V650 H0Z"/>
+        <g class="fireflies" filter="url(#softGlow)"><circle cx="259" cy="493" r="2.6"/><circle cx="356" cy="451" r="2"/><circle cx="1195" cy="467" r="2.4"/><circle cx="1290" cy="515" r="1.8"/><circle cx="1080" cy="535" r="2"/></g>
+      </svg>
+      <div class="vignette"></div>
+    </div>
+
+    <div class="site-shell">
+      <a class="skip-link" href="#main-content">Skip to content</a>
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Nazrin Azimzada, home"><img class="brand-mark" src="assets/images/nazrin.jpg" alt="" width="42" height="42"><span class="brand-name">Nazrin Azimzada</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current="page">Projects</a>
+        </nav>
+        <div class="social-links social-links--header">
+          <a href="https://github.com/nezlineee" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.7 1.15 1.7 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.62 5.23-5.11 5.51.4.35.75 1.03.75 2.08V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"/></svg></a>
+          <a href="https://www.linkedin.com/in/nazrin-azimzada-8aaa75382" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.9H4.98V9.4h2.95v9.5ZM6.45 8.1a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.47 10.8h-2.94v-4.62c0-1.1-.02-2.52-1.54-2.52-1.55 0-1.79 1.2-1.79 2.44v4.7H9.7V9.4h2.82v1.3h.04c.39-.74 1.35-1.52 2.78-1.52 2.98 0 3.53 1.96 3.53 4.5v5.22Z"/></svg></a>
+        </div>
+      </header>
+
+      <main class="page-content inner-page projects-page" id="main-content">
+        <header class="page-heading">
+          <p class="eyebrow"><span class="eyebrow-star">✦</span> Things I’ve been building</p>
+          <h1>Project <span>garden</span></h1>
+          <p>These spaces are ready for the stories, images, and details of each project.</p>
+        </header>
+        <section class="project-grid" aria-label="Projects">
+          <article class="project-card">
+            <a class="project-art project-art--logic" href="https://youtu.be/oWGpAU7A4QU" target="_blank" rel="noopener noreferrer" aria-label="Watch Logic Gates with Transistors on YouTube (opens in a new tab)">
+              <img class="project-art-image" src="https://img.youtube.com/vi/oWGpAU7A4QU/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+              <span class="project-play" aria-hidden="true"></span>
+              <span class="art-label">Circuit study</span><span class="art-orbit" aria-hidden="true"></span>
+            </a>
+            <div class="project-card-body">
+              <p class="project-index">01 <span>— Electronics</span></p>
+              <h2>Logic Gates with Transistors</h2>
+              <p class="project-description">This project focused on understanding how fundamental digital logic gates work through practical hardware construction. We built basic NOT, OR, and AND logic gates using transistors and other electronic components. The project helped demonstrate how electronic components can be combined to perform logical operations and how these basic circuits form the foundation of digital systems.</p>
+              <details class="project-details"><summary>More project details <span aria-hidden="true">＋</span></summary><div class="project-fun-fact"><span class="project-fun-fact-icon" aria-hidden="true">✦</span><p><strong>Fun Fact</strong><span>We couldn't get anything done during our first lab session, but we managed to complete everything in the second lab!</span></p></div></details>
+              <a class="button button--primary project-watch" href="https://youtu.be/oWGpAU7A4QU" target="_blank" rel="noopener noreferrer">Watch Project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <a class="project-art project-art--code" href="https://www.youtube.com/watch?v=AmBuxjAVLfs" target="_blank" rel="noopener noreferrer" aria-label="Watch Hour of Code on YouTube (opens in a new tab)">
+              <img class="project-art-image" src="https://img.youtube.com/vi/AmBuxjAVLfs/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+              <span class="project-play" aria-hidden="true"></span>
+              <span class="art-label">Hour of Code</span><span class="art-orbit" aria-hidden="true"></span>
+            </a>
+            <div class="project-card-body">
+              <p class="project-index">02 <span>— Community coding</span></p>
+              <h2>Hour of Code</h2>
+              <p class="project-description">This project involved organizing an Hour of Code event to introduce programming concepts to members of the community. The goal was to make coding more accessible and engaging by creating an opportunity for participants to explore programming through practical activities. It was also an opportunity to share knowledge, encourage curiosity about technology, and demonstrate that coding can be an enjoyable learning experience.</p>
+              <details class="project-details"><summary>More project details <span aria-hidden="true">＋</span></summary><div class="project-fun-fact"><span class="project-fun-fact-icon" aria-hidden="true">✦</span><p><strong>Fun Fact</strong><span>We visited Jabrayil School No. 25 to organize our Hour of Code event and introduce students to coding.</span></p></div></details>
+              <a class="button button--primary project-watch" href="https://www.youtube.com/watch?v=AmBuxjAVLfs" target="_blank" rel="noopener noreferrer">Watch Project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <a class="project-art project-art--robot" href="https://youtu.be/N8QrZCqCXjY" target="_blank" rel="noopener noreferrer" aria-label="Watch Robotics on YouTube (opens in a new tab)">
+              <img class="project-art-image" src="https://img.youtube.com/vi/N8QrZCqCXjY/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+              <span class="project-play" aria-hidden="true"></span>
+              <span class="art-label">Robotics</span><span class="art-orbit" aria-hidden="true"></span>
+            </a>
+            <div class="project-card-body">
+              <p class="project-index">03 <span>— Robotics</span></p>
+              <h2>Robotics</h2>
+              <p class="project-description">This project focused on programming LEGO robots to accomplish a defined purpose. We worked on translating a given objective into logical instructions and implementing them through robot programming. The project provided a practical opportunity to explore robotics, computational thinking, and the relationship between software instructions and physical robot behavior.</p>
+              <details class="project-details"><summary>More project details <span aria-hidden="true">＋</span></summary><div class="project-fun-fact"><span class="project-fun-fact-icon" aria-hidden="true">✦</span><p><strong>Fun Fact</strong><span>We had a lot of fun with the other teams during our second lab session!</span></p></div></details>
+              <a class="button button--primary project-watch" href="https://youtu.be/N8QrZCqCXjY" target="_blank" rel="noopener noreferrer">Watch Project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>© <span data-year></span> Nazrin Azimzada</span><span class="footer-note">Made of curiosity &amp; a little stardust</span>
+        <div class="footer-socials"><a href="https://github.com/nezlineee" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/nazrin-azimzada-8aaa75382" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+      </footer>
+    </div>
+    <script src="background.js" defer></script>
+  </body>
+</html>
